@@ -61,3 +61,46 @@ NEED to order more BSA (ask Steven if there is a budget I can do this with...?)
 I run 16 samples/plate. Therefore, I have about 3 more plates to run. 
 
 **Note**: I still need to go back to all my previous data and adjust the standard curves. For any samples that are around the lowest dilution, I'll re-run with the new standard curve... so that will be more qPCR I need to run to get accurate low counts for those samples, if any exist. 
+
+# UPDATE: 2026-12-09: Qubit
+
+Ran all DNA extracted in this batch on Qubit using the dsDNA High Sensitivity kit.
+
+I let the reagents thaw from fridge to room temperature. I also let the DNA thaw to room temp.
+
+I made the standards:       
+10ul of standard 1 + 190ul of working solution    
+10ul of standard 2 + 190ul of working solution      
+
+I made the tubes for each sample:     
+2ul of DNA + 198ul of working solution     
+
+I vortexed each tube for 3 seconds and ran on the Qubit 3.0 for the dsDNA assay.
+
+Results:      
+
+Standard 1 = 83.17	     
+Standard 2 = 18386.33        
+
+| sample_id  | qubit_dsDNA_ng/ul |
+|------------|-------------------|
+| M_EM_01    |                34 |
+| M_EM_02    |              25.2 |
+| M_EM_04    |              36.4 |
+| M_EM_08    |                36 |
+| M_EMVP_02  |              25.8 |
+| M_EMVP_03  |              19.6 |
+| M_EMVP_05  |                25 |
+| M_EMVP_06  |              24.9 |
+| M_MVP_03   |                35 |
+| M_MVP_04   |              19.5 |
+| M_MVP_05   |              27.3 |
+| M_MVP_07   |              20.5 |
+| M_MSW_03   |              20.4 |
+| M_MSW_04   |              38.3 |
+| M_MSW_05   |              36.2 |
+| M_MSW_06   |              36.3 |
+| M_Blank_01 |                 0 |
+| M_Blank_02 |                 0 |
+
+There's DNA in every single sample! So, the qPCR results are either that there is no _V. pectenicida_ in the samples, or that there might be some PCR inhibition from the mussel body tissue DNA... 
